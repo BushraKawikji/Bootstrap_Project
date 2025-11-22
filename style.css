@@ -1,0 +1,67 @@
+    body {
+      background-color: #f5f7fb;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    }
+
+    .section-title {
+      font-weight: 700;
+    }
+
+    .section-subtitle {
+      color: #6c757d;
+    }
+
+    .course-card {
+      border: none;
+      border-radius: 1rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+    }
+
+    .course-header {
+      padding: 2rem 1.5rem 1.25rem;
+      color: #fff;
+    }
+
+    .course-js    { background: #ffc947; }
+    .course-css   { background: #3454d1; }
+    .course-gatsby{ background: #7646e3; }
+    .course-wp    { background: #0073aa; }
+    .course-react { background: #00bcd4; }
+    .course-graphql { background: #ff4b8b; }
+    .course-angular { background: #e53935; }
+    .course-python  { background: #1a73e8; }
+
+    .course-level {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .course-price {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .rating i {
+      font-size: 0.85rem;
+      color: #f8b400;
+    }
+
+    .rating span {
+      color: #6c757d;
+      font-size: 0.85rem;
+      margin-left: 0.25rem;
+    }
+
+    .tab-btn {
+      font-weight: 500;
+    }
